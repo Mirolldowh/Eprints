@@ -1,1 +1,4 @@
 cfg/cfg.d/database.pl
+documents/
+html/
+var/
